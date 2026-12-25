@@ -14,10 +14,10 @@
     "@cssnr/vitepress-plugin-contributors": "github:cssnr/vitepress-plugin-contributors#e1f3628164d82e8d368542cdf5858156dddb68e8",
     "@cssnr/vitepress-plugin-copybutton": "^0.0.3",
     "vitepress": "^1.6.4",
-    "vitepress-plugin-group-icons": "^1.7.5"
+    "vitepress-plugin-group-icons": "^1.8.2"
   },
   "devDependencies": {
-    "prettier": "^3.8.3",
-    "vitepress-chat": "^0.0.1"
+    "prettier": "^3.10.3",
+    "vitepress-chat": "^0.0.5"
   }
 }
